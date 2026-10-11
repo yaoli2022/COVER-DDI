@@ -76,7 +76,7 @@ routing ablations and three adapted DDI systems (TextDDI, DDI-GPT, CBR-DDI).
 | `freeze/` | MD5 list of every input the code reads and the inventory of the scored pairs (`freeze/README.md`) |
 | `results/main/` | every result reported in the paper |
 | `figures/` | the paper's figures, drawn from `results/main/` |
-| `logs/` | reports written by the self-test, the step 3 run, and the paper-table check |
+| `logs/` | reports written by the self-test and the step 3 run |
 
 No script calls a model: every number is computed from the frozen model predictions and the label manifests.
 
@@ -116,9 +116,6 @@ Options:
   severity, selection, merged, druglevel, t2, counts, unknown, batches, ablation, values`.
 - `python3 code/step5_extra.py --no-budget` skips the evidence-budget computation, which is the long part and the only part
   that needs the experiment's prompt-building modules.
-- `python3 code/verify_paper_tables.py --paper PAPER.tex [--dataset-table TABLE.tex] [--report FILE]` recomputes every
-  results table of a LaTeX source of the paper from the predictions and labels and compares it cell by cell (default report:
-  `logs/paper_table_check.txt`).
 
 Steps 4–7 overwrite the corresponding files in `results/main/` and `figures/`. The K-Paths evidence length in the evidence
 budget depends on the iteration order of Python string sets, so a rerun of `step5_extra.py` can give slightly different
@@ -133,7 +130,6 @@ K-Paths lengths than `results/main/evidence_budget.csv`.
 | `step4_baselines.py` | label-prior baselines |
 | `step5_extra.py` | drug counts, entity audit, retrieval quality, parser audit, natural coverage, evidence budget |
 | `make_figures.py` | figures |
-| `verify_paper_tables.py` | cell-by-cell check of the paper's results tables |
 
 ## Main results
 
