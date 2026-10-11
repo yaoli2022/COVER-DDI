@@ -1,0 +1,16 @@
+{
+ "co.allyes.test.f1": "0.826",
+ "co.dev.n": "465",
+ "co.test.mcc": "0.543",
+ "co.test.n": "466",
+ "ho.C1.cov": "0.873",
+ "ho.C1.f1": "0.769",
+ "ho.C1.mcc": "0.475",
+ "ho.C4.cov": "0.483",
+ "ho.C4.f1": "0.876",
+ "ho.C4.mcc": "0.637",
+ "prior.A.pct": "83.2",
+ "prior.C.pct": "32.1",
+ "prior.allyes.A": "0.908",
+ "prior.covonly.test": "0.864"
+}

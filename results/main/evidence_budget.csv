@@ -1,0 +1,9 @@
+method,scenario,n_pairs,evidence_chars_mean,evidence_chars_median,pairs_with_zero_evidence
+C3 TF-IDF RAG (300),ALL,931,2497,2473,0
+C5 RAG+CoT (300),ALL,931,2497,2473,0
+C3 TF-IDF RAG (full),ALL,931,2289,2306,1
+C7 MindMap,ALL,931,1081,1237,0
+C8 StructGPT,ALL,931,1020,1231,0
+C9 K-Paths,ALL,931,512,152,0
+C4 KG-Verifier,ALL,931,960,942,101
+C11 KG+RAG Hybrid,ALL,931,2817,3440,0

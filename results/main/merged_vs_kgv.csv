@@ -1,0 +1,8 @@
+comparison,scope,metric,n_cases,delta,ci_low,ci_high,significant,undefined_draws
+Merged-label KG minus KG-Verifier,all,ans_f1,931,0.0392992053507889,0.029848948620934568,0.04878529581137225,True,0
+Merged-label KG minus KG-Verifier,all,ans_recall,931,0.05779728118995375,0.042941864021925125,0.07208955223880598,True,0
+Merged-label KG minus KG-Verifier,all,ans_precision,931,0.01607416196105138,0.007279459710771041,0.02532599728162488,True,0
+Merged-label KG minus KG-Verifier,all,ans_fpr,931,0.004317141334725258,-0.022792207792207808,0.03312577915705153,False,0
+Merged-label KG minus KG-Verifier,all,strict_f1,931,0.03259350373313874,0.021038552769102048,0.04448636338316608,True,0
+Merged-label KG minus KG-Verifier,all,abstention_rate,931,0.015037593984962405,0.0015037593984962294,0.028356605800214818,True,0
+Merged-label KG minus KG-Verifier,all,mcc,931,0.04039777580801529,0.009998369573727683,0.06968592901779458,True,0

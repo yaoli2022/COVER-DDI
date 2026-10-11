@@ -1,0 +1,6 @@
+Selection_rank,case_id,ground_truth_severity,reason_main,C4_YES,C4_NO,C4_UNKNOWN,Selection_rule
+1,EXT0221,MAJOR,BENCHMARK_POSITIVE,0,3,2,Highest KG-Verifier NO count across 5 models; ties by UNKNOWN count then case_id
+2,EXT0226,MAJOR,BENCHMARK_POSITIVE,0,3,2,Highest KG-Verifier NO count across 5 models; ties by UNKNOWN count then case_id
+3,EXT0228,MAJOR,BENCHMARK_POSITIVE,0,3,2,Highest KG-Verifier NO count across 5 models; ties by UNKNOWN count then case_id
+4,EXT0229,MAJOR,BENCHMARK_POSITIVE,0,3,2,Highest KG-Verifier NO count across 5 models; ties by UNKNOWN count then case_id
+5,EXT0241,MAJOR,BENCHMARK_POSITIVE,0,3,2,Highest KG-Verifier NO count across 5 models; ties by UNKNOWN count then case_id

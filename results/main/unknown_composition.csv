@@ -1,0 +1,11 @@
+condition,method,n_evaluations,unknown_total,explicit_abstention,bracketed_answer_lost,empty_response,parse_failure_other,explicit_share,lost_share_of_all_evaluations
+C1,LLM-only,4655,626,626,0,0,0,1.0,0.0
+C2,Self-verify,4655,444,443,0,0,1,0.9977477477477478,0.0
+C3,TF-IDF RAG,4655,1093,1093,0,0,0,1.0,0.0
+C5,RAG+CoT,4655,2362,2360,0,0,2,0.9991532599491956,0.0
+C7,MindMap,4655,433,433,0,0,0,1.0,0.0
+C8,StructGPT,4655,709,709,0,0,0,1.0,0.0
+C9,K-Paths,4655,293,293,0,0,0,1.0,0.0
+C6,Merged-label KG,4655,2511,2511,0,0,0,1.0,0.0
+C11,KG+RAG Hybrid,4655,1132,1130,0,0,2,0.9982332155477032,0.0
+C4,KG-Verifier,4655,2441,2435,0,0,6,0.9975419909873003,0.0

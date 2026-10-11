@@ -1,0 +1,727 @@
+scope,model,condition,method,gt,pred,count
+pooled,ALL,C1,LLM-only,MAJOR,MAJOR,657
+pooled,ALL,C1,LLM-only,MAJOR,MODERATE,258
+pooled,ALL,C1,LLM-only,MAJOR,MINOR,19
+pooled,ALL,C1,LLM-only,MODERATE,MAJOR,244
+pooled,ALL,C1,LLM-only,MODERATE,MODERATE,423
+pooled,ALL,C1,LLM-only,MODERATE,MINOR,100
+pooled,ALL,C1,LLM-only,MINOR,MAJOR,16
+pooled,ALL,C1,LLM-only,MINOR,MODERATE,94
+pooled,ALL,C1,LLM-only,MINOR,MINOR,28
+pooled,ALL,C1,LLM-only,ALL,not_scored,1361
+pooled,ALL,C1,LLM-only,ALL,positive_without_grade,20
+pooled,ALL,C2,Self-verify,MAJOR,MAJOR,677
+pooled,ALL,C2,Self-verify,MAJOR,MODERATE,297
+pooled,ALL,C2,Self-verify,MAJOR,MINOR,26
+pooled,ALL,C2,Self-verify,MODERATE,MAJOR,262
+pooled,ALL,C2,Self-verify,MODERATE,MODERATE,414
+pooled,ALL,C2,Self-verify,MODERATE,MINOR,109
+pooled,ALL,C2,Self-verify,MINOR,MAJOR,13
+pooled,ALL,C2,Self-verify,MINOR,MODERATE,89
+pooled,ALL,C2,Self-verify,MINOR,MINOR,47
+pooled,ALL,C2,Self-verify,ALL,not_scored,1266
+pooled,ALL,C2,Self-verify,ALL,positive_without_grade,20
+pooled,ALL,C3,TF-IDF RAG,MAJOR,MAJOR,468
+pooled,ALL,C3,TF-IDF RAG,MAJOR,MODERATE,144
+pooled,ALL,C3,TF-IDF RAG,MAJOR,MINOR,3
+pooled,ALL,C3,TF-IDF RAG,MODERATE,MAJOR,147
+pooled,ALL,C3,TF-IDF RAG,MODERATE,MODERATE,261
+pooled,ALL,C3,TF-IDF RAG,MODERATE,MINOR,20
+pooled,ALL,C3,TF-IDF RAG,MINOR,MAJOR,6
+pooled,ALL,C3,TF-IDF RAG,MINOR,MODERATE,64
+pooled,ALL,C3,TF-IDF RAG,MINOR,MINOR,12
+pooled,ALL,C3,TF-IDF RAG,ALL,not_scored,2075
+pooled,ALL,C3,TF-IDF RAG,ALL,positive_without_grade,20
+pooled,ALL,C5,RAG+CoT,MAJOR,MAJOR,313
+pooled,ALL,C5,RAG+CoT,MAJOR,MODERATE,226
+pooled,ALL,C5,RAG+CoT,MAJOR,MINOR,7
+pooled,ALL,C5,RAG+CoT,MODERATE,MAJOR,109
+pooled,ALL,C5,RAG+CoT,MODERATE,MODERATE,306
+pooled,ALL,C5,RAG+CoT,MODERATE,MINOR,19
+pooled,ALL,C5,RAG+CoT,MINOR,MAJOR,5
+pooled,ALL,C5,RAG+CoT,MINOR,MODERATE,61
+pooled,ALL,C5,RAG+CoT,MINOR,MINOR,8
+pooled,ALL,C5,RAG+CoT,ALL,not_scored,2146
+pooled,ALL,C5,RAG+CoT,ALL,positive_without_grade,20
+pooled,ALL,C7,MindMap,MAJOR,MAJOR,476
+pooled,ALL,C7,MindMap,MAJOR,MODERATE,267
+pooled,ALL,C7,MindMap,MAJOR,MINOR,10
+pooled,ALL,C7,MindMap,MODERATE,MAJOR,147
+pooled,ALL,C7,MindMap,MODERATE,MODERATE,367
+pooled,ALL,C7,MindMap,MODERATE,MINOR,45
+pooled,ALL,C7,MindMap,MINOR,MAJOR,2
+pooled,ALL,C7,MindMap,MINOR,MODERATE,84
+pooled,ALL,C7,MindMap,MINOR,MINOR,13
+pooled,ALL,C7,MindMap,ALL,not_scored,1789
+pooled,ALL,C7,MindMap,ALL,positive_without_grade,20
+pooled,ALL,C8,StructGPT,MAJOR,MAJOR,590
+pooled,ALL,C8,StructGPT,MAJOR,MODERATE,313
+pooled,ALL,C8,StructGPT,MAJOR,MINOR,17
+pooled,ALL,C8,StructGPT,MODERATE,MAJOR,220
+pooled,ALL,C8,StructGPT,MODERATE,MODERATE,508
+pooled,ALL,C8,StructGPT,MODERATE,MINOR,62
+pooled,ALL,C8,StructGPT,MINOR,MAJOR,12
+pooled,ALL,C8,StructGPT,MINOR,MODERATE,106
+pooled,ALL,C8,StructGPT,MINOR,MINOR,49
+pooled,ALL,C8,StructGPT,ALL,not_scored,1323
+pooled,ALL,C8,StructGPT,ALL,positive_without_grade,20
+pooled,ALL,C9,K-Paths,MAJOR,MAJOR,666
+pooled,ALL,C9,K-Paths,MAJOR,MODERATE,252
+pooled,ALL,C9,K-Paths,MAJOR,MINOR,22
+pooled,ALL,C9,K-Paths,MODERATE,MAJOR,272
+pooled,ALL,C9,K-Paths,MODERATE,MODERATE,455
+pooled,ALL,C9,K-Paths,MODERATE,MINOR,72
+pooled,ALL,C9,K-Paths,MINOR,MAJOR,9
+pooled,ALL,C9,K-Paths,MINOR,MODERATE,110
+pooled,ALL,C9,K-Paths,MINOR,MINOR,45
+pooled,ALL,C9,K-Paths,ALL,not_scored,1297
+pooled,ALL,C9,K-Paths,ALL,positive_without_grade,20
+pooled,ALL,C6,Merged-label KG,MAJOR,MAJOR,489
+pooled,ALL,C6,Merged-label KG,MAJOR,MODERATE,236
+pooled,ALL,C6,Merged-label KG,MAJOR,MINOR,4
+pooled,ALL,C6,Merged-label KG,MODERATE,MAJOR,225
+pooled,ALL,C6,Merged-label KG,MODERATE,MODERATE,373
+pooled,ALL,C6,Merged-label KG,MODERATE,MINOR,24
+pooled,ALL,C6,Merged-label KG,MINOR,MAJOR,13
+pooled,ALL,C6,Merged-label KG,MINOR,MODERATE,103
+pooled,ALL,C6,Merged-label KG,MINOR,MINOR,16
+pooled,ALL,C6,Merged-label KG,ALL,not_scored,1717
+pooled,ALL,C6,Merged-label KG,ALL,positive_without_grade,20
+pooled,ALL,C11,KG+RAG Hybrid,MAJOR,MAJOR,277
+pooled,ALL,C11,KG+RAG Hybrid,MAJOR,MODERATE,290
+pooled,ALL,C11,KG+RAG Hybrid,MAJOR,MINOR,33
+pooled,ALL,C11,KG+RAG Hybrid,MODERATE,MAJOR,87
+pooled,ALL,C11,KG+RAG Hybrid,MODERATE,MODERATE,335
+pooled,ALL,C11,KG+RAG Hybrid,MODERATE,MINOR,102
+pooled,ALL,C11,KG+RAG Hybrid,MINOR,MAJOR,4
+pooled,ALL,C11,KG+RAG Hybrid,MINOR,MODERATE,54
+pooled,ALL,C11,KG+RAG Hybrid,MINOR,MINOR,41
+pooled,ALL,C11,KG+RAG Hybrid,ALL,not_scored,1977
+pooled,ALL,C11,KG+RAG Hybrid,ALL,positive_without_grade,20
+pooled,ALL,C4,KG-Verifier,MAJOR,MAJOR,283
+pooled,ALL,C4,KG-Verifier,MAJOR,MODERATE,255
+pooled,ALL,C4,KG-Verifier,MAJOR,MINOR,19
+pooled,ALL,C4,KG-Verifier,MODERATE,MAJOR,83
+pooled,ALL,C4,KG-Verifier,MODERATE,MODERATE,338
+pooled,ALL,C4,KG-Verifier,MODERATE,MINOR,84
+pooled,ALL,C4,KG-Verifier,MINOR,MAJOR,6
+pooled,ALL,C4,KG-Verifier,MINOR,MODERATE,52
+pooled,ALL,C4,KG-Verifier,MINOR,MINOR,26
+pooled,ALL,C4,KG-Verifier,ALL,not_scored,2054
+pooled,ALL,C4,KG-Verifier,ALL,positive_without_grade,20
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MAJOR,MAJOR,58
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MAJOR,MODERATE,7
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MAJOR,MINOR,8
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MODERATE,MAJOR,35
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MODERATE,MODERATE,13
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MODERATE,MINOR,24
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MINOR,MAJOR,1
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MINOR,MODERATE,2
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),MINOR,MINOR,17
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),ALL,not_scored,1015
+pooled,ALL,C4_hard,KG-Verifier (hard anchor),ALL,positive_without_grade,20
+per-model,GPT-4o,C1,LLM-only,MAJOR,MAJOR,89
+per-model,GPT-4o,C1,LLM-only,MAJOR,MODERATE,14
+per-model,GPT-4o,C1,LLM-only,MAJOR,MINOR,0
+per-model,GPT-4o,C1,LLM-only,MODERATE,MAJOR,24
+per-model,GPT-4o,C1,LLM-only,MODERATE,MODERATE,68
+per-model,GPT-4o,C1,LLM-only,MODERATE,MINOR,3
+per-model,GPT-4o,C1,LLM-only,MINOR,MAJOR,2
+per-model,GPT-4o,C1,LLM-only,MINOR,MODERATE,12
+per-model,GPT-4o,C1,LLM-only,MINOR,MINOR,3
+per-model,GPT-4o,C1,LLM-only,ALL,not_scored,425
+per-model,GPT-4o,C1,LLM-only,ALL,positive_without_grade,4
+per-model,GPT-4o,C2,Self-verify,MAJOR,MAJOR,90
+per-model,GPT-4o,C2,Self-verify,MAJOR,MODERATE,31
+per-model,GPT-4o,C2,Self-verify,MAJOR,MINOR,1
+per-model,GPT-4o,C2,Self-verify,MODERATE,MAJOR,21
+per-model,GPT-4o,C2,Self-verify,MODERATE,MODERATE,63
+per-model,GPT-4o,C2,Self-verify,MODERATE,MINOR,8
+per-model,GPT-4o,C2,Self-verify,MINOR,MAJOR,0
+per-model,GPT-4o,C2,Self-verify,MINOR,MODERATE,9
+per-model,GPT-4o,C2,Self-verify,MINOR,MINOR,4
+per-model,GPT-4o,C2,Self-verify,ALL,not_scored,413
+per-model,GPT-4o,C2,Self-verify,ALL,positive_without_grade,4
+per-model,GPT-4o,C3,TF-IDF RAG,MAJOR,MAJOR,52
+per-model,GPT-4o,C3,TF-IDF RAG,MAJOR,MODERATE,12
+per-model,GPT-4o,C3,TF-IDF RAG,MAJOR,MINOR,0
+per-model,GPT-4o,C3,TF-IDF RAG,MODERATE,MAJOR,12
+per-model,GPT-4o,C3,TF-IDF RAG,MODERATE,MODERATE,23
+per-model,GPT-4o,C3,TF-IDF RAG,MODERATE,MINOR,1
+per-model,GPT-4o,C3,TF-IDF RAG,MINOR,MAJOR,0
+per-model,GPT-4o,C3,TF-IDF RAG,MINOR,MODERATE,4
+per-model,GPT-4o,C3,TF-IDF RAG,MINOR,MINOR,1
+per-model,GPT-4o,C3,TF-IDF RAG,ALL,not_scored,535
+per-model,GPT-4o,C3,TF-IDF RAG,ALL,positive_without_grade,4
+per-model,GPT-4o,C5,RAG+CoT,MAJOR,MAJOR,41
+per-model,GPT-4o,C5,RAG+CoT,MAJOR,MODERATE,82
+per-model,GPT-4o,C5,RAG+CoT,MAJOR,MINOR,0
+per-model,GPT-4o,C5,RAG+CoT,MODERATE,MAJOR,10
+per-model,GPT-4o,C5,RAG+CoT,MODERATE,MODERATE,85
+per-model,GPT-4o,C5,RAG+CoT,MODERATE,MINOR,2
+per-model,GPT-4o,C5,RAG+CoT,MINOR,MAJOR,0
+per-model,GPT-4o,C5,RAG+CoT,MINOR,MODERATE,15
+per-model,GPT-4o,C5,RAG+CoT,MINOR,MINOR,4
+per-model,GPT-4o,C5,RAG+CoT,ALL,not_scored,401
+per-model,GPT-4o,C5,RAG+CoT,ALL,positive_without_grade,4
+per-model,GPT-4o,C7,MindMap,MAJOR,MAJOR,56
+per-model,GPT-4o,C7,MindMap,MAJOR,MODERATE,12
+per-model,GPT-4o,C7,MindMap,MAJOR,MINOR,0
+per-model,GPT-4o,C7,MindMap,MODERATE,MAJOR,16
+per-model,GPT-4o,C7,MindMap,MODERATE,MODERATE,33
+per-model,GPT-4o,C7,MindMap,MODERATE,MINOR,0
+per-model,GPT-4o,C7,MindMap,MINOR,MAJOR,0
+per-model,GPT-4o,C7,MindMap,MINOR,MODERATE,5
+per-model,GPT-4o,C7,MindMap,MINOR,MINOR,0
+per-model,GPT-4o,C7,MindMap,ALL,not_scored,518
+per-model,GPT-4o,C7,MindMap,ALL,positive_without_grade,4
+per-model,GPT-4o,C8,StructGPT,MAJOR,MAJOR,91
+per-model,GPT-4o,C8,StructGPT,MAJOR,MODERATE,39
+per-model,GPT-4o,C8,StructGPT,MAJOR,MINOR,4
+per-model,GPT-4o,C8,StructGPT,MODERATE,MAJOR,37
+per-model,GPT-4o,C8,StructGPT,MODERATE,MODERATE,81
+per-model,GPT-4o,C8,StructGPT,MODERATE,MINOR,7
+per-model,GPT-4o,C8,StructGPT,MINOR,MAJOR,0
+per-model,GPT-4o,C8,StructGPT,MINOR,MODERATE,14
+per-model,GPT-4o,C8,StructGPT,MINOR,MINOR,11
+per-model,GPT-4o,C8,StructGPT,ALL,not_scored,356
+per-model,GPT-4o,C8,StructGPT,ALL,positive_without_grade,4
+per-model,GPT-4o,C9,K-Paths,MAJOR,MAJOR,108
+per-model,GPT-4o,C9,K-Paths,MAJOR,MODERATE,34
+per-model,GPT-4o,C9,K-Paths,MAJOR,MINOR,0
+per-model,GPT-4o,C9,K-Paths,MODERATE,MAJOR,45
+per-model,GPT-4o,C9,K-Paths,MODERATE,MODERATE,82
+per-model,GPT-4o,C9,K-Paths,MODERATE,MINOR,2
+per-model,GPT-4o,C9,K-Paths,MINOR,MAJOR,0
+per-model,GPT-4o,C9,K-Paths,MINOR,MODERATE,16
+per-model,GPT-4o,C9,K-Paths,MINOR,MINOR,9
+per-model,GPT-4o,C9,K-Paths,ALL,not_scored,344
+per-model,GPT-4o,C9,K-Paths,ALL,positive_without_grade,4
+per-model,GPT-4o,C6,Merged-label KG,MAJOR,MAJOR,83
+per-model,GPT-4o,C6,Merged-label KG,MAJOR,MODERATE,44
+per-model,GPT-4o,C6,Merged-label KG,MAJOR,MINOR,0
+per-model,GPT-4o,C6,Merged-label KG,MODERATE,MAJOR,31
+per-model,GPT-4o,C6,Merged-label KG,MODERATE,MODERATE,74
+per-model,GPT-4o,C6,Merged-label KG,MODERATE,MINOR,4
+per-model,GPT-4o,C6,Merged-label KG,MINOR,MAJOR,0
+per-model,GPT-4o,C6,Merged-label KG,MINOR,MODERATE,13
+per-model,GPT-4o,C6,Merged-label KG,MINOR,MINOR,9
+per-model,GPT-4o,C6,Merged-label KG,ALL,not_scored,382
+per-model,GPT-4o,C6,Merged-label KG,ALL,positive_without_grade,4
+per-model,GPT-4o,C11,KG+RAG Hybrid,MAJOR,MAJOR,21
+per-model,GPT-4o,C11,KG+RAG Hybrid,MAJOR,MODERATE,20
+per-model,GPT-4o,C11,KG+RAG Hybrid,MAJOR,MINOR,0
+per-model,GPT-4o,C11,KG+RAG Hybrid,MODERATE,MAJOR,6
+per-model,GPT-4o,C11,KG+RAG Hybrid,MODERATE,MODERATE,23
+per-model,GPT-4o,C11,KG+RAG Hybrid,MODERATE,MINOR,8
+per-model,GPT-4o,C11,KG+RAG Hybrid,MINOR,MAJOR,0
+per-model,GPT-4o,C11,KG+RAG Hybrid,MINOR,MODERATE,2
+per-model,GPT-4o,C11,KG+RAG Hybrid,MINOR,MINOR,2
+per-model,GPT-4o,C11,KG+RAG Hybrid,ALL,not_scored,558
+per-model,GPT-4o,C11,KG+RAG Hybrid,ALL,positive_without_grade,4
+per-model,GPT-4o,C4,KG-Verifier,MAJOR,MAJOR,26
+per-model,GPT-4o,C4,KG-Verifier,MAJOR,MODERATE,19
+per-model,GPT-4o,C4,KG-Verifier,MAJOR,MINOR,0
+per-model,GPT-4o,C4,KG-Verifier,MODERATE,MAJOR,7
+per-model,GPT-4o,C4,KG-Verifier,MODERATE,MODERATE,30
+per-model,GPT-4o,C4,KG-Verifier,MODERATE,MINOR,7
+per-model,GPT-4o,C4,KG-Verifier,MINOR,MAJOR,0
+per-model,GPT-4o,C4,KG-Verifier,MINOR,MODERATE,3
+per-model,GPT-4o,C4,KG-Verifier,MINOR,MINOR,2
+per-model,GPT-4o,C4,KG-Verifier,ALL,not_scored,546
+per-model,GPT-4o,C4,KG-Verifier,ALL,positive_without_grade,4
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MAJOR,MAJOR,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MAJOR,MODERATE,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MAJOR,MINOR,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MODERATE,MAJOR,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MODERATE,MODERATE,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MODERATE,MINOR,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MINOR,MAJOR,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MINOR,MODERATE,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),MINOR,MINOR,0
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),ALL,not_scored,236
+per-model,GPT-4o,C4_hard,KG-Verifier (hard anchor),ALL,positive_without_grade,4
+per-model,GPT-5.4,C1,LLM-only,MAJOR,MAJOR,155
+per-model,GPT-5.4,C1,LLM-only,MAJOR,MODERATE,91
+per-model,GPT-5.4,C1,LLM-only,MAJOR,MINOR,0
+per-model,GPT-5.4,C1,LLM-only,MODERATE,MAJOR,36
+per-model,GPT-5.4,C1,LLM-only,MODERATE,MODERATE,142
+per-model,GPT-5.4,C1,LLM-only,MODERATE,MINOR,11
+per-model,GPT-5.4,C1,LLM-only,MINOR,MAJOR,0
+per-model,GPT-5.4,C1,LLM-only,MINOR,MODERATE,28
+per-model,GPT-5.4,C1,LLM-only,MINOR,MINOR,5
+per-model,GPT-5.4,C1,LLM-only,ALL,not_scored,172
+per-model,GPT-5.4,C1,LLM-only,ALL,positive_without_grade,4
+per-model,GPT-5.4,C2,Self-verify,MAJOR,MAJOR,146
+per-model,GPT-5.4,C2,Self-verify,MAJOR,MODERATE,91
+per-model,GPT-5.4,C2,Self-verify,MAJOR,MINOR,1
+per-model,GPT-5.4,C2,Self-verify,MODERATE,MAJOR,31
+per-model,GPT-5.4,C2,Self-verify,MODERATE,MODERATE,109
+per-model,GPT-5.4,C2,Self-verify,MODERATE,MINOR,21
+per-model,GPT-5.4,C2,Self-verify,MINOR,MAJOR,0
+per-model,GPT-5.4,C2,Self-verify,MINOR,MODERATE,21
+per-model,GPT-5.4,C2,Self-verify,MINOR,MINOR,14
+per-model,GPT-5.4,C2,Self-verify,ALL,not_scored,206
+per-model,GPT-5.4,C2,Self-verify,ALL,positive_without_grade,4
+per-model,GPT-5.4,C3,TF-IDF RAG,MAJOR,MAJOR,144
+per-model,GPT-5.4,C3,TF-IDF RAG,MAJOR,MODERATE,65
+per-model,GPT-5.4,C3,TF-IDF RAG,MAJOR,MINOR,0
+per-model,GPT-5.4,C3,TF-IDF RAG,MODERATE,MAJOR,27
+per-model,GPT-5.4,C3,TF-IDF RAG,MODERATE,MODERATE,125
+per-model,GPT-5.4,C3,TF-IDF RAG,MODERATE,MINOR,2
+per-model,GPT-5.4,C3,TF-IDF RAG,MINOR,MAJOR,1
+per-model,GPT-5.4,C3,TF-IDF RAG,MINOR,MODERATE,25
+per-model,GPT-5.4,C3,TF-IDF RAG,MINOR,MINOR,6
+per-model,GPT-5.4,C3,TF-IDF RAG,ALL,not_scored,245
+per-model,GPT-5.4,C3,TF-IDF RAG,ALL,positive_without_grade,4
+per-model,GPT-5.4,C5,RAG+CoT,MAJOR,MAJOR,89
+per-model,GPT-5.4,C5,RAG+CoT,MAJOR,MODERATE,35
+per-model,GPT-5.4,C5,RAG+CoT,MAJOR,MINOR,0
+per-model,GPT-5.4,C5,RAG+CoT,MODERATE,MAJOR,19
+per-model,GPT-5.4,C5,RAG+CoT,MODERATE,MODERATE,81
+per-model,GPT-5.4,C5,RAG+CoT,MODERATE,MINOR,0
+per-model,GPT-5.4,C5,RAG+CoT,MINOR,MAJOR,1
+per-model,GPT-5.4,C5,RAG+CoT,MINOR,MODERATE,13
+per-model,GPT-5.4,C5,RAG+CoT,MINOR,MINOR,0
+per-model,GPT-5.4,C5,RAG+CoT,ALL,not_scored,402
+per-model,GPT-5.4,C5,RAG+CoT,ALL,positive_without_grade,4
+per-model,GPT-5.4,C7,MindMap,MAJOR,MAJOR,137
+per-model,GPT-5.4,C7,MindMap,MAJOR,MODERATE,88
+per-model,GPT-5.4,C7,MindMap,MAJOR,MINOR,0
+per-model,GPT-5.4,C7,MindMap,MODERATE,MAJOR,29
+per-model,GPT-5.4,C7,MindMap,MODERATE,MODERATE,128
+per-model,GPT-5.4,C7,MindMap,MODERATE,MINOR,11
+per-model,GPT-5.4,C7,MindMap,MINOR,MAJOR,1
+per-model,GPT-5.4,C7,MindMap,MINOR,MODERATE,22
+per-model,GPT-5.4,C7,MindMap,MINOR,MINOR,7
+per-model,GPT-5.4,C7,MindMap,ALL,not_scored,217
+per-model,GPT-5.4,C7,MindMap,ALL,positive_without_grade,4
+per-model,GPT-5.4,C8,StructGPT,MAJOR,MAJOR,134
+per-model,GPT-5.4,C8,StructGPT,MAJOR,MODERATE,97
+per-model,GPT-5.4,C8,StructGPT,MAJOR,MINOR,2
+per-model,GPT-5.4,C8,StructGPT,MODERATE,MAJOR,23
+per-model,GPT-5.4,C8,StructGPT,MODERATE,MODERATE,144
+per-model,GPT-5.4,C8,StructGPT,MODERATE,MINOR,16
+per-model,GPT-5.4,C8,StructGPT,MINOR,MAJOR,2
+per-model,GPT-5.4,C8,StructGPT,MINOR,MODERATE,24
+per-model,GPT-5.4,C8,StructGPT,MINOR,MINOR,9
+per-model,GPT-5.4,C8,StructGPT,ALL,not_scored,189
+per-model,GPT-5.4,C8,StructGPT,ALL,positive_without_grade,4
+per-model,GPT-5.4,C9,K-Paths,MAJOR,MAJOR,158
+per-model,GPT-5.4,C9,K-Paths,MAJOR,MODERATE,63
+per-model,GPT-5.4,C9,K-Paths,MAJOR,MINOR,0
+per-model,GPT-5.4,C9,K-Paths,MODERATE,MAJOR,43
+per-model,GPT-5.4,C9,K-Paths,MODERATE,MODERATE,121
+per-model,GPT-5.4,C9,K-Paths,MODERATE,MINOR,17
+per-model,GPT-5.4,C9,K-Paths,MINOR,MAJOR,1
+per-model,GPT-5.4,C9,K-Paths,MINOR,MODERATE,25
+per-model,GPT-5.4,C9,K-Paths,MINOR,MINOR,7
+per-model,GPT-5.4,C9,K-Paths,ALL,not_scored,205
+per-model,GPT-5.4,C9,K-Paths,ALL,positive_without_grade,4
+per-model,GPT-5.4,C6,Merged-label KG,MAJOR,MAJOR,116
+per-model,GPT-5.4,C6,Merged-label KG,MAJOR,MODERATE,100
+per-model,GPT-5.4,C6,Merged-label KG,MAJOR,MINOR,0
+per-model,GPT-5.4,C6,Merged-label KG,MODERATE,MAJOR,36
+per-model,GPT-5.4,C6,Merged-label KG,MODERATE,MODERATE,132
+per-model,GPT-5.4,C6,Merged-label KG,MODERATE,MINOR,11
+per-model,GPT-5.4,C6,Merged-label KG,MINOR,MAJOR,2
+per-model,GPT-5.4,C6,Merged-label KG,MINOR,MODERATE,34
+per-model,GPT-5.4,C6,Merged-label KG,MINOR,MINOR,5
+per-model,GPT-5.4,C6,Merged-label KG,ALL,not_scored,204
+per-model,GPT-5.4,C6,Merged-label KG,ALL,positive_without_grade,4
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MAJOR,MAJOR,85
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MAJOR,MODERATE,114
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MAJOR,MINOR,0
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MODERATE,MAJOR,15
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MODERATE,MODERATE,129
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MODERATE,MINOR,14
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MINOR,MAJOR,2
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MINOR,MODERATE,15
+per-model,GPT-5.4,C11,KG+RAG Hybrid,MINOR,MINOR,10
+per-model,GPT-5.4,C11,KG+RAG Hybrid,ALL,not_scored,256
+per-model,GPT-5.4,C11,KG+RAG Hybrid,ALL,positive_without_grade,4
+per-model,GPT-5.4,C4,KG-Verifier,MAJOR,MAJOR,95
+per-model,GPT-5.4,C4,KG-Verifier,MAJOR,MODERATE,101
+per-model,GPT-5.4,C4,KG-Verifier,MAJOR,MINOR,0
+per-model,GPT-5.4,C4,KG-Verifier,MODERATE,MAJOR,18
+per-model,GPT-5.4,C4,KG-Verifier,MODERATE,MODERATE,122
+per-model,GPT-5.4,C4,KG-Verifier,MODERATE,MINOR,17
+per-model,GPT-5.4,C4,KG-Verifier,MINOR,MAJOR,2
+per-model,GPT-5.4,C4,KG-Verifier,MINOR,MODERATE,17
+per-model,GPT-5.4,C4,KG-Verifier,MINOR,MINOR,5
+per-model,GPT-5.4,C4,KG-Verifier,ALL,not_scored,263
+per-model,GPT-5.4,C4,KG-Verifier,ALL,positive_without_grade,4
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MAJOR,MAJOR,0
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MAJOR,MODERATE,0
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MAJOR,MINOR,0
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MODERATE,MAJOR,0
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MODERATE,MODERATE,2
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MODERATE,MINOR,0
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MINOR,MAJOR,0
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MINOR,MODERATE,1
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),MINOR,MINOR,0
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),ALL,not_scored,233
+per-model,GPT-5.4,C4_hard,KG-Verifier (hard anchor),ALL,positive_without_grade,4
+per-model,Gemini,C1,LLM-only,MAJOR,MAJOR,202
+per-model,Gemini,C1,LLM-only,MAJOR,MODERATE,48
+per-model,Gemini,C1,LLM-only,MAJOR,MINOR,6
+per-model,Gemini,C1,LLM-only,MODERATE,MAJOR,113
+per-model,Gemini,C1,LLM-only,MODERATE,MODERATE,84
+per-model,Gemini,C1,LLM-only,MODERATE,MINOR,12
+per-model,Gemini,C1,LLM-only,MINOR,MAJOR,8
+per-model,Gemini,C1,LLM-only,MINOR,MODERATE,29
+per-model,Gemini,C1,LLM-only,MINOR,MINOR,5
+per-model,Gemini,C1,LLM-only,ALL,not_scored,133
+per-model,Gemini,C1,LLM-only,ALL,positive_without_grade,4
+per-model,Gemini,C2,Self-verify,MAJOR,MAJOR,215
+per-model,Gemini,C2,Self-verify,MAJOR,MODERATE,58
+per-model,Gemini,C2,Self-verify,MAJOR,MINOR,7
+per-model,Gemini,C2,Self-verify,MODERATE,MAJOR,127
+per-model,Gemini,C2,Self-verify,MODERATE,MODERATE,89
+per-model,Gemini,C2,Self-verify,MODERATE,MINOR,17
+per-model,Gemini,C2,Self-verify,MINOR,MAJOR,8
+per-model,Gemini,C2,Self-verify,MINOR,MODERATE,27
+per-model,Gemini,C2,Self-verify,MINOR,MINOR,10
+per-model,Gemini,C2,Self-verify,ALL,not_scored,82
+per-model,Gemini,C2,Self-verify,ALL,positive_without_grade,4
+per-model,Gemini,C3,TF-IDF RAG,MAJOR,MAJOR,169
+per-model,Gemini,C3,TF-IDF RAG,MAJOR,MODERATE,44
+per-model,Gemini,C3,TF-IDF RAG,MAJOR,MINOR,1
+per-model,Gemini,C3,TF-IDF RAG,MODERATE,MAJOR,88
+per-model,Gemini,C3,TF-IDF RAG,MODERATE,MODERATE,76
+per-model,Gemini,C3,TF-IDF RAG,MODERATE,MINOR,5
+per-model,Gemini,C3,TF-IDF RAG,MINOR,MAJOR,4
+per-model,Gemini,C3,TF-IDF RAG,MINOR,MODERATE,27
+per-model,Gemini,C3,TF-IDF RAG,MINOR,MINOR,2
+per-model,Gemini,C3,TF-IDF RAG,ALL,not_scored,224
+per-model,Gemini,C3,TF-IDF RAG,ALL,positive_without_grade,4
+per-model,Gemini,C5,RAG+CoT,MAJOR,MAJOR,60
+per-model,Gemini,C5,RAG+CoT,MAJOR,MODERATE,44
+per-model,Gemini,C5,RAG+CoT,MAJOR,MINOR,0
+per-model,Gemini,C5,RAG+CoT,MODERATE,MAJOR,24
+per-model,Gemini,C5,RAG+CoT,MODERATE,MODERATE,76
+per-model,Gemini,C5,RAG+CoT,MODERATE,MINOR,1
+per-model,Gemini,C5,RAG+CoT,MINOR,MAJOR,0
+per-model,Gemini,C5,RAG+CoT,MINOR,MODERATE,18
+per-model,Gemini,C5,RAG+CoT,MINOR,MINOR,0
+per-model,Gemini,C5,RAG+CoT,ALL,not_scored,417
+per-model,Gemini,C5,RAG+CoT,ALL,positive_without_grade,4
+per-model,Gemini,C7,MindMap,MAJOR,MAJOR,142
+per-model,Gemini,C7,MindMap,MAJOR,MODERATE,82
+per-model,Gemini,C7,MindMap,MAJOR,MINOR,3
+per-model,Gemini,C7,MindMap,MODERATE,MAJOR,74
+per-model,Gemini,C7,MindMap,MODERATE,MODERATE,119
+per-model,Gemini,C7,MindMap,MODERATE,MINOR,6
+per-model,Gemini,C7,MindMap,MINOR,MAJOR,1
+per-model,Gemini,C7,MindMap,MINOR,MODERATE,39
+per-model,Gemini,C7,MindMap,MINOR,MINOR,2
+per-model,Gemini,C7,MindMap,ALL,not_scored,172
+per-model,Gemini,C7,MindMap,ALL,positive_without_grade,4
+per-model,Gemini,C8,StructGPT,MAJOR,MAJOR,167
+per-model,Gemini,C8,StructGPT,MAJOR,MODERATE,76
+per-model,Gemini,C8,StructGPT,MAJOR,MINOR,0
+per-model,Gemini,C8,StructGPT,MODERATE,MAJOR,90
+per-model,Gemini,C8,StructGPT,MODERATE,MODERATE,133
+per-model,Gemini,C8,StructGPT,MODERATE,MINOR,3
+per-model,Gemini,C8,StructGPT,MINOR,MAJOR,10
+per-model,Gemini,C8,StructGPT,MINOR,MODERATE,40
+per-model,Gemini,C8,StructGPT,MINOR,MINOR,0
+per-model,Gemini,C8,StructGPT,ALL,not_scored,121
+per-model,Gemini,C8,StructGPT,ALL,positive_without_grade,4
+per-model,Gemini,C9,K-Paths,MAJOR,MAJOR,197
+per-model,Gemini,C9,K-Paths,MAJOR,MODERATE,51
+per-model,Gemini,C9,K-Paths,MAJOR,MINOR,0
+per-model,Gemini,C9,K-Paths,MODERATE,MAJOR,118
+per-model,Gemini,C9,K-Paths,MODERATE,MODERATE,99
+per-model,Gemini,C9,K-Paths,MODERATE,MINOR,3
+per-model,Gemini,C9,K-Paths,MINOR,MAJOR,8
+per-model,Gemini,C9,K-Paths,MINOR,MODERATE,42
+per-model,Gemini,C9,K-Paths,MINOR,MINOR,1
+per-model,Gemini,C9,K-Paths,ALL,not_scored,121
+per-model,Gemini,C9,K-Paths,ALL,positive_without_grade,4
+per-model,Gemini,C6,Merged-label KG,MAJOR,MAJOR,141
+per-model,Gemini,C6,Merged-label KG,MAJOR,MODERATE,46
+per-model,Gemini,C6,Merged-label KG,MAJOR,MINOR,3
+per-model,Gemini,C6,Merged-label KG,MODERATE,MAJOR,87
+per-model,Gemini,C6,Merged-label KG,MODERATE,MODERATE,90
+per-model,Gemini,C6,Merged-label KG,MODERATE,MINOR,1
+per-model,Gemini,C6,Merged-label KG,MINOR,MAJOR,9
+per-model,Gemini,C6,Merged-label KG,MINOR,MODERATE,28
+per-model,Gemini,C6,Merged-label KG,MINOR,MINOR,0
+per-model,Gemini,C6,Merged-label KG,ALL,not_scored,235
+per-model,Gemini,C6,Merged-label KG,ALL,positive_without_grade,4
+per-model,Gemini,C11,KG+RAG Hybrid,MAJOR,MAJOR,103
+per-model,Gemini,C11,KG+RAG Hybrid,MAJOR,MODERATE,90
+per-model,Gemini,C11,KG+RAG Hybrid,MAJOR,MINOR,0
+per-model,Gemini,C11,KG+RAG Hybrid,MODERATE,MAJOR,43
+per-model,Gemini,C11,KG+RAG Hybrid,MODERATE,MODERATE,129
+per-model,Gemini,C11,KG+RAG Hybrid,MODERATE,MINOR,5
+per-model,Gemini,C11,KG+RAG Hybrid,MINOR,MAJOR,2
+per-model,Gemini,C11,KG+RAG Hybrid,MINOR,MODERATE,32
+per-model,Gemini,C11,KG+RAG Hybrid,MINOR,MINOR,2
+per-model,Gemini,C11,KG+RAG Hybrid,ALL,not_scored,234
+per-model,Gemini,C11,KG+RAG Hybrid,ALL,positive_without_grade,4
+per-model,Gemini,C4,KG-Verifier,MAJOR,MAJOR,122
+per-model,Gemini,C4,KG-Verifier,MAJOR,MODERATE,92
+per-model,Gemini,C4,KG-Verifier,MAJOR,MINOR,5
+per-model,Gemini,C4,KG-Verifier,MODERATE,MAJOR,46
+per-model,Gemini,C4,KG-Verifier,MODERATE,MODERATE,150
+per-model,Gemini,C4,KG-Verifier,MODERATE,MINOR,7
+per-model,Gemini,C4,KG-Verifier,MINOR,MAJOR,4
+per-model,Gemini,C4,KG-Verifier,MINOR,MODERATE,30
+per-model,Gemini,C4,KG-Verifier,MINOR,MINOR,2
+per-model,Gemini,C4,KG-Verifier,ALL,not_scored,182
+per-model,Gemini,C4,KG-Verifier,ALL,positive_without_grade,4
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MAJOR,MAJOR,6
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MAJOR,MODERATE,0
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MAJOR,MINOR,0
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MODERATE,MAJOR,1
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MODERATE,MODERATE,0
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MODERATE,MINOR,0
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MINOR,MAJOR,0
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MINOR,MODERATE,0
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),MINOR,MINOR,0
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),ALL,not_scored,229
+per-model,Gemini,C4_hard,KG-Verifier (hard anchor),ALL,positive_without_grade,4
+per-model,Grok,C1,LLM-only,MAJOR,MAJOR,109
+per-model,Grok,C1,LLM-only,MAJOR,MODERATE,101
+per-model,Grok,C1,LLM-only,MAJOR,MINOR,0
+per-model,Grok,C1,LLM-only,MODERATE,MAJOR,23
+per-model,Grok,C1,LLM-only,MODERATE,MODERATE,119
+per-model,Grok,C1,LLM-only,MODERATE,MINOR,19
+per-model,Grok,C1,LLM-only,MINOR,MAJOR,0
+per-model,Grok,C1,LLM-only,MINOR,MODERATE,24
+per-model,Grok,C1,LLM-only,MINOR,MINOR,6
+per-model,Grok,C1,LLM-only,ALL,not_scored,239
+per-model,Grok,C1,LLM-only,ALL,positive_without_grade,4
+per-model,Grok,C2,Self-verify,MAJOR,MAJOR,116
+per-model,Grok,C2,Self-verify,MAJOR,MODERATE,99
+per-model,Grok,C2,Self-verify,MAJOR,MINOR,1
+per-model,Grok,C2,Self-verify,MODERATE,MAJOR,27
+per-model,Grok,C2,Self-verify,MODERATE,MODERATE,111
+per-model,Grok,C2,Self-verify,MODERATE,MINOR,21
+per-model,Grok,C2,Self-verify,MINOR,MAJOR,0
+per-model,Grok,C2,Self-verify,MINOR,MODERATE,24
+per-model,Grok,C2,Self-verify,MINOR,MINOR,4
+per-model,Grok,C2,Self-verify,ALL,not_scored,237
+per-model,Grok,C2,Self-verify,ALL,positive_without_grade,4
+per-model,Grok,C3,TF-IDF RAG,MAJOR,MAJOR,56
+per-model,Grok,C3,TF-IDF RAG,MAJOR,MODERATE,18
+per-model,Grok,C3,TF-IDF RAG,MAJOR,MINOR,0
+per-model,Grok,C3,TF-IDF RAG,MODERATE,MAJOR,7
+per-model,Grok,C3,TF-IDF RAG,MODERATE,MODERATE,32
+per-model,Grok,C3,TF-IDF RAG,MODERATE,MINOR,0
+per-model,Grok,C3,TF-IDF RAG,MINOR,MAJOR,0
+per-model,Grok,C3,TF-IDF RAG,MINOR,MODERATE,8
+per-model,Grok,C3,TF-IDF RAG,MINOR,MINOR,0
+per-model,Grok,C3,TF-IDF RAG,ALL,not_scored,519
+per-model,Grok,C3,TF-IDF RAG,ALL,positive_without_grade,4
+per-model,Grok,C5,RAG+CoT,MAJOR,MAJOR,50
+per-model,Grok,C5,RAG+CoT,MAJOR,MODERATE,14
+per-model,Grok,C5,RAG+CoT,MAJOR,MINOR,0
+per-model,Grok,C5,RAG+CoT,MODERATE,MAJOR,9
+per-model,Grok,C5,RAG+CoT,MODERATE,MODERATE,20
+per-model,Grok,C5,RAG+CoT,MODERATE,MINOR,0
+per-model,Grok,C5,RAG+CoT,MINOR,MAJOR,0
+per-model,Grok,C5,RAG+CoT,MINOR,MODERATE,6
+per-model,Grok,C5,RAG+CoT,MINOR,MINOR,0
+per-model,Grok,C5,RAG+CoT,ALL,not_scored,541
+per-model,Grok,C5,RAG+CoT,ALL,positive_without_grade,4
+per-model,Grok,C7,MindMap,MAJOR,MAJOR,89
+per-model,Grok,C7,MindMap,MAJOR,MODERATE,70
+per-model,Grok,C7,MindMap,MAJOR,MINOR,0
+per-model,Grok,C7,MindMap,MODERATE,MAJOR,14
+per-model,Grok,C7,MindMap,MODERATE,MODERATE,71
+per-model,Grok,C7,MindMap,MODERATE,MINOR,3
+per-model,Grok,C7,MindMap,MINOR,MAJOR,0
+per-model,Grok,C7,MindMap,MINOR,MODERATE,16
+per-model,Grok,C7,MindMap,MINOR,MINOR,0
+per-model,Grok,C7,MindMap,ALL,not_scored,377
+per-model,Grok,C7,MindMap,ALL,positive_without_grade,4
+per-model,Grok,C8,StructGPT,MAJOR,MAJOR,109
+per-model,Grok,C8,StructGPT,MAJOR,MODERATE,77
+per-model,Grok,C8,StructGPT,MAJOR,MINOR,0
+per-model,Grok,C8,StructGPT,MODERATE,MAJOR,28
+per-model,Grok,C8,StructGPT,MODERATE,MODERATE,107
+per-model,Grok,C8,StructGPT,MODERATE,MINOR,7
+per-model,Grok,C8,StructGPT,MINOR,MAJOR,0
+per-model,Grok,C8,StructGPT,MINOR,MODERATE,24
+per-model,Grok,C8,StructGPT,MINOR,MINOR,9
+per-model,Grok,C8,StructGPT,ALL,not_scored,279
+per-model,Grok,C8,StructGPT,ALL,positive_without_grade,4
+per-model,Grok,C9,K-Paths,MAJOR,MAJOR,125
+per-model,Grok,C9,K-Paths,MAJOR,MODERATE,68
+per-model,Grok,C9,K-Paths,MAJOR,MINOR,1
+per-model,Grok,C9,K-Paths,MODERATE,MAJOR,34
+per-model,Grok,C9,K-Paths,MODERATE,MODERATE,111
+per-model,Grok,C9,K-Paths,MODERATE,MINOR,8
+per-model,Grok,C9,K-Paths,MINOR,MAJOR,0
+per-model,Grok,C9,K-Paths,MINOR,MODERATE,25
+per-model,Grok,C9,K-Paths,MINOR,MINOR,8
+per-model,Grok,C9,K-Paths,ALL,not_scored,260
+per-model,Grok,C9,K-Paths,ALL,positive_without_grade,4
+per-model,Grok,C6,Merged-label KG,MAJOR,MAJOR,47
+per-model,Grok,C6,Merged-label KG,MAJOR,MODERATE,26
+per-model,Grok,C6,Merged-label KG,MAJOR,MINOR,0
+per-model,Grok,C6,Merged-label KG,MODERATE,MAJOR,15
+per-model,Grok,C6,Merged-label KG,MODERATE,MODERATE,27
+per-model,Grok,C6,Merged-label KG,MODERATE,MINOR,4
+per-model,Grok,C6,Merged-label KG,MINOR,MAJOR,0
+per-model,Grok,C6,Merged-label KG,MINOR,MODERATE,8
+per-model,Grok,C6,Merged-label KG,MINOR,MINOR,2
+per-model,Grok,C6,Merged-label KG,ALL,not_scored,511
+per-model,Grok,C6,Merged-label KG,ALL,positive_without_grade,4
+per-model,Grok,C11,KG+RAG Hybrid,MAJOR,MAJOR,28
+per-model,Grok,C11,KG+RAG Hybrid,MAJOR,MODERATE,31
+per-model,Grok,C11,KG+RAG Hybrid,MAJOR,MINOR,0
+per-model,Grok,C11,KG+RAG Hybrid,MODERATE,MAJOR,9
+per-model,Grok,C11,KG+RAG Hybrid,MODERATE,MODERATE,27
+per-model,Grok,C11,KG+RAG Hybrid,MODERATE,MINOR,2
+per-model,Grok,C11,KG+RAG Hybrid,MINOR,MAJOR,0
+per-model,Grok,C11,KG+RAG Hybrid,MINOR,MODERATE,5
+per-model,Grok,C11,KG+RAG Hybrid,MINOR,MINOR,2
+per-model,Grok,C11,KG+RAG Hybrid,ALL,not_scored,536
+per-model,Grok,C11,KG+RAG Hybrid,ALL,positive_without_grade,4
+per-model,Grok,C4,KG-Verifier,MAJOR,MAJOR,16
+per-model,Grok,C4,KG-Verifier,MAJOR,MODERATE,13
+per-model,Grok,C4,KG-Verifier,MAJOR,MINOR,0
+per-model,Grok,C4,KG-Verifier,MODERATE,MAJOR,3
+per-model,Grok,C4,KG-Verifier,MODERATE,MODERATE,11
+per-model,Grok,C4,KG-Verifier,MODERATE,MINOR,0
+per-model,Grok,C4,KG-Verifier,MINOR,MAJOR,0
+per-model,Grok,C4,KG-Verifier,MINOR,MODERATE,2
+per-model,Grok,C4,KG-Verifier,MINOR,MINOR,0
+per-model,Grok,C4,KG-Verifier,ALL,not_scored,595
+per-model,Grok,C4,KG-Verifier,ALL,positive_without_grade,4
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MAJOR,MAJOR,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MAJOR,MODERATE,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MAJOR,MINOR,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MODERATE,MAJOR,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MODERATE,MODERATE,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MODERATE,MINOR,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MINOR,MAJOR,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MINOR,MODERATE,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),MINOR,MINOR,0
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),ALL,not_scored,236
+per-model,Grok,C4_hard,KG-Verifier (hard anchor),ALL,positive_without_grade,4
+per-model,Llama,C1,LLM-only,MAJOR,MAJOR,102
+per-model,Llama,C1,LLM-only,MAJOR,MODERATE,4
+per-model,Llama,C1,LLM-only,MAJOR,MINOR,13
+per-model,Llama,C1,LLM-only,MODERATE,MAJOR,48
+per-model,Llama,C1,LLM-only,MODERATE,MODERATE,10
+per-model,Llama,C1,LLM-only,MODERATE,MINOR,55
+per-model,Llama,C1,LLM-only,MINOR,MAJOR,6
+per-model,Llama,C1,LLM-only,MINOR,MODERATE,1
+per-model,Llama,C1,LLM-only,MINOR,MINOR,9
+per-model,Llama,C1,LLM-only,ALL,not_scored,392
+per-model,Llama,C1,LLM-only,ALL,positive_without_grade,4
+per-model,Llama,C2,Self-verify,MAJOR,MAJOR,110
+per-model,Llama,C2,Self-verify,MAJOR,MODERATE,18
+per-model,Llama,C2,Self-verify,MAJOR,MINOR,16
+per-model,Llama,C2,Self-verify,MODERATE,MAJOR,56
+per-model,Llama,C2,Self-verify,MODERATE,MODERATE,42
+per-model,Llama,C2,Self-verify,MODERATE,MINOR,42
+per-model,Llama,C2,Self-verify,MINOR,MAJOR,5
+per-model,Llama,C2,Self-verify,MINOR,MODERATE,8
+per-model,Llama,C2,Self-verify,MINOR,MINOR,15
+per-model,Llama,C2,Self-verify,ALL,not_scored,328
+per-model,Llama,C2,Self-verify,ALL,positive_without_grade,4
+per-model,Llama,C3,TF-IDF RAG,MAJOR,MAJOR,47
+per-model,Llama,C3,TF-IDF RAG,MAJOR,MODERATE,5
+per-model,Llama,C3,TF-IDF RAG,MAJOR,MINOR,2
+per-model,Llama,C3,TF-IDF RAG,MODERATE,MAJOR,13
+per-model,Llama,C3,TF-IDF RAG,MODERATE,MODERATE,5
+per-model,Llama,C3,TF-IDF RAG,MODERATE,MINOR,12
+per-model,Llama,C3,TF-IDF RAG,MINOR,MAJOR,1
+per-model,Llama,C3,TF-IDF RAG,MINOR,MODERATE,0
+per-model,Llama,C3,TF-IDF RAG,MINOR,MINOR,3
+per-model,Llama,C3,TF-IDF RAG,ALL,not_scored,552
+per-model,Llama,C3,TF-IDF RAG,ALL,positive_without_grade,4
+per-model,Llama,C5,RAG+CoT,MAJOR,MAJOR,73
+per-model,Llama,C5,RAG+CoT,MAJOR,MODERATE,51
+per-model,Llama,C5,RAG+CoT,MAJOR,MINOR,7
+per-model,Llama,C5,RAG+CoT,MODERATE,MAJOR,47
+per-model,Llama,C5,RAG+CoT,MODERATE,MODERATE,44
+per-model,Llama,C5,RAG+CoT,MODERATE,MINOR,16
+per-model,Llama,C5,RAG+CoT,MINOR,MAJOR,4
+per-model,Llama,C5,RAG+CoT,MINOR,MODERATE,9
+per-model,Llama,C5,RAG+CoT,MINOR,MINOR,4
+per-model,Llama,C5,RAG+CoT,ALL,not_scored,385
+per-model,Llama,C5,RAG+CoT,ALL,positive_without_grade,4
+per-model,Llama,C7,MindMap,MAJOR,MAJOR,52
+per-model,Llama,C7,MindMap,MAJOR,MODERATE,15
+per-model,Llama,C7,MindMap,MAJOR,MINOR,7
+per-model,Llama,C7,MindMap,MODERATE,MAJOR,14
+per-model,Llama,C7,MindMap,MODERATE,MODERATE,16
+per-model,Llama,C7,MindMap,MODERATE,MINOR,25
+per-model,Llama,C7,MindMap,MINOR,MAJOR,0
+per-model,Llama,C7,MindMap,MINOR,MODERATE,2
+per-model,Llama,C7,MindMap,MINOR,MINOR,4
+per-model,Llama,C7,MindMap,ALL,not_scored,505
+per-model,Llama,C7,MindMap,ALL,positive_without_grade,4
+per-model,Llama,C8,StructGPT,MAJOR,MAJOR,89
+per-model,Llama,C8,StructGPT,MAJOR,MODERATE,24
+per-model,Llama,C8,StructGPT,MAJOR,MINOR,11
+per-model,Llama,C8,StructGPT,MODERATE,MAJOR,42
+per-model,Llama,C8,StructGPT,MODERATE,MODERATE,43
+per-model,Llama,C8,StructGPT,MODERATE,MINOR,29
+per-model,Llama,C8,StructGPT,MINOR,MAJOR,0
+per-model,Llama,C8,StructGPT,MINOR,MODERATE,4
+per-model,Llama,C8,StructGPT,MINOR,MINOR,20
+per-model,Llama,C8,StructGPT,ALL,not_scored,378
+per-model,Llama,C8,StructGPT,ALL,positive_without_grade,4
+per-model,Llama,C9,K-Paths,MAJOR,MAJOR,78
+per-model,Llama,C9,K-Paths,MAJOR,MODERATE,36
+per-model,Llama,C9,K-Paths,MAJOR,MINOR,21
+per-model,Llama,C9,K-Paths,MODERATE,MAJOR,32
+per-model,Llama,C9,K-Paths,MODERATE,MODERATE,42
+per-model,Llama,C9,K-Paths,MODERATE,MINOR,42
+per-model,Llama,C9,K-Paths,MINOR,MAJOR,0
+per-model,Llama,C9,K-Paths,MINOR,MODERATE,2
+per-model,Llama,C9,K-Paths,MINOR,MINOR,20
+per-model,Llama,C9,K-Paths,ALL,not_scored,367
+per-model,Llama,C9,K-Paths,ALL,positive_without_grade,4
+per-model,Llama,C6,Merged-label KG,MAJOR,MAJOR,102
+per-model,Llama,C6,Merged-label KG,MAJOR,MODERATE,20
+per-model,Llama,C6,Merged-label KG,MAJOR,MINOR,1
+per-model,Llama,C6,Merged-label KG,MODERATE,MAJOR,56
+per-model,Llama,C6,Merged-label KG,MODERATE,MODERATE,50
+per-model,Llama,C6,Merged-label KG,MODERATE,MINOR,4
+per-model,Llama,C6,Merged-label KG,MINOR,MAJOR,2
+per-model,Llama,C6,Merged-label KG,MINOR,MODERATE,20
+per-model,Llama,C6,Merged-label KG,MINOR,MINOR,0
+per-model,Llama,C6,Merged-label KG,ALL,not_scored,385
+per-model,Llama,C6,Merged-label KG,ALL,positive_without_grade,4
+per-model,Llama,C11,KG+RAG Hybrid,MAJOR,MAJOR,40
+per-model,Llama,C11,KG+RAG Hybrid,MAJOR,MODERATE,35
+per-model,Llama,C11,KG+RAG Hybrid,MAJOR,MINOR,33
+per-model,Llama,C11,KG+RAG Hybrid,MODERATE,MAJOR,14
+per-model,Llama,C11,KG+RAG Hybrid,MODERATE,MODERATE,27
+per-model,Llama,C11,KG+RAG Hybrid,MODERATE,MINOR,73
+per-model,Llama,C11,KG+RAG Hybrid,MINOR,MAJOR,0
+per-model,Llama,C11,KG+RAG Hybrid,MINOR,MODERATE,0
+per-model,Llama,C11,KG+RAG Hybrid,MINOR,MINOR,25
+per-model,Llama,C11,KG+RAG Hybrid,ALL,not_scored,393
+per-model,Llama,C11,KG+RAG Hybrid,ALL,positive_without_grade,4
+per-model,Llama,C4,KG-Verifier,MAJOR,MAJOR,24
+per-model,Llama,C4,KG-Verifier,MAJOR,MODERATE,30
+per-model,Llama,C4,KG-Verifier,MAJOR,MINOR,14
+per-model,Llama,C4,KG-Verifier,MODERATE,MAJOR,9
+per-model,Llama,C4,KG-Verifier,MODERATE,MODERATE,25
+per-model,Llama,C4,KG-Verifier,MODERATE,MINOR,53
+per-model,Llama,C4,KG-Verifier,MINOR,MAJOR,0
+per-model,Llama,C4,KG-Verifier,MINOR,MODERATE,0
+per-model,Llama,C4,KG-Verifier,MINOR,MINOR,17
+per-model,Llama,C4,KG-Verifier,ALL,not_scored,468
+per-model,Llama,C4,KG-Verifier,ALL,positive_without_grade,4
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MAJOR,MAJOR,52
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MAJOR,MODERATE,7
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MAJOR,MINOR,8
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MODERATE,MAJOR,34
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MODERATE,MODERATE,11
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MODERATE,MINOR,24
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MINOR,MAJOR,1
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MINOR,MODERATE,1
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),MINOR,MINOR,17
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),ALL,not_scored,81
+per-model,Llama,C4_hard,KG-Verifier (hard anchor),ALL,positive_without_grade,4

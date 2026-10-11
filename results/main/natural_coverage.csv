@@ -1,0 +1,4 @@
+group,pairs,Pair-level,Drug-level,Partial,Out-of-KG,Pair-level_pct,Drug-level_pct,Partial_pct,Out-of-KG_pct
+code-B and code-V files (graded pairs),19940,11602,4638,3467,233,58.2,23.3,17.4,1.2
+twelve other ATC files (graded pairs not in B/V),172626,110501,37193,23856,1076,64.0,21.5,13.8,0.6
+scored positives (certain-only labels),644,240,85,235,84,37.3,13.2,36.5,13.0

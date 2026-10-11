@@ -1,0 +1,5 @@
+pair_id,drug_a,drug_b,scenario,reason_main,orig_table_drugscom,orig_table_fda_names_pair
+NEG0073,Secobarbital,Minocycline,Pair-level,DRUGSCOM_IN_ORIGINAL_TABLE,documented (grade not visible),False
+NEG0077,Gabapentin,Zonisamide,Pair-level,DRUGSCOM_IN_ORIGINAL_TABLE,documented (Moderate),False
+NEG0236,Diroximel fumarate,Anthrax vaccine,Pair-level,DRUGSCOM_IN_ORIGINAL_TABLE,documented (grade not visible),False
+NEG0386,Levodopa,Oxycodone,Pair-level,DRUGSCOM_IN_ORIGINAL_TABLE,documented (Moderate),False
