@@ -22,8 +22,7 @@ DDInter provides the interaction labels; DrugBank provides the grounding evidenc
 | **Partial** | only one of the two drugs | the available profile |
 | **Out-of-KG** | neither drug | no structured evidence |
 
-Each instance is a drug pair with a detection label (a documented interaction, or a presumed negative with no record in the
-frozen download of all fourteen DDInter ATC files) and a coverage label. A verifier answers `YES`, `NO`, or `UNKNOWN`
+Each instance is a drug pair with a detection label and a coverage label. A verifier answers `YES`, `NO`, or `UNKNOWN`
 (abstention).
 
 ## Benchmark
@@ -84,16 +83,6 @@ No script calls a model: every number is computed from the frozen model predicti
 ## Requirements
 
 - Python 3.12 with `numpy` and `matplotlib` 3.8.4.
-- The folder must sit at the root of the experiment repository, because the code reads the frozen inputs relative to its
-  parent directory (read-only):
-  - the raw model predictions listed in `freeze/inputs_md5.csv` (`followup_2026_09/reparsed/...`) and
-    `rerun_2026_09/results/main_*.json`;
-  - the frozen DDInter download `external/ddinter2/ddinter_downloads_code_*.csv`;
-  - the DrugBank KG database `drugbank_kg.db`;
-  - the full-corpus retrieval index `followup_2026_09/index/full_rag_top3.json`;
-  - the entity-resolution audit `followup_2026_09/analysis/entity_resolution_drugs.csv` and `entity_resolution_pairs.csv`;
-  - for the evidence-budget and retrieval statistics only: the experiment's prompt-building modules (`ddi_rag.py`,
-    `followup_2026_09/code/evidence_budget.py` and the modules it imports).
 
 ## Running the code
 
