@@ -1,5 +1,7 @@
 # COVER-DDI: A Coverage-Stratified Evaluation of LLM-Based Drug–Drug Interaction Verification
 
+COVER-DDI code and original analysis artifacts are released under the repository license. DDInter-derived data remain subject to CC BY-NC-SA 4.0. DrugBank-derived content remains subject to the applicable DrugBank license and is not redistributed beyond what that license permits. Users must obtain any restricted source data from the original providers.
+
 This repository contains the results and the analysis code of **COVER-DDI**, a coverage-stratified diagnostic benchmark for
 zero-shot drug–drug interaction (DDI) verification with large language models (LLMs).
 
