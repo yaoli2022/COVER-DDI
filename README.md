@@ -121,9 +121,7 @@ Options:
 - `python3 code/step5_extra.py --no-budget` skips the evidence-budget computation, which is the long part and the only part
   that needs the experiment's prompt-building modules.
 
-Steps 4–7 overwrite the corresponding files in `results/main/` and `figures/`. The K-Paths evidence length in the evidence
-budget depends on the iteration order of Python string sets, so a rerun of `step5_extra.py` can give slightly different
-K-Paths lengths than `results/main/evidence_budget.csv`.
+Steps 4–7 overwrite the corresponding files in `results/main/` and `figures/`.
 
 | Script | Role |
 |---|---|
@@ -137,12 +135,10 @@ K-Paths lengths than `results/main/evidence_budget.csv`.
 
 ## Experiment code
 
-`experiment_code/` shows how the experiments were run; it keeps the folder layout of the original experiment. All reported
-numbers can be reproduced from the released results with `code/`, without calling any model.
+`experiment_code/` shows how the experiments were run.
 
 1. **DrugBank knowledge graph.** `build_kg_db.py` parses the DrugBank XML release into the SQLite KG `drugbank_kg.db`
-   (approved drugs with pharmacology text and their interaction records). `parse_drugbank_xml_v2.py` builds the 300-record
-   corpus of the TF-IDF retriever, and `followup_2026_09/code/build_full_rag_index.py` the full-corpus retrieval index.
+   (approved drugs with pharmacology text and their interaction records).
 2. **Benchmark.** `generate_test_cases_stratified.py` samples the COVER-DDI pairs from the DDInter code-B and code-V files,
    stratified by coverage regime (`test_cases_stratified.py`); `build_cover_ddi_ext.py` samples COVER-DDI-Ext from the
    twelve other ATC files (`test_cases_ext.py`). The scored labels after the label audit are in `labels/`.
@@ -151,23 +147,16 @@ numbers can be reproduced from the released results with `code/`, without callin
    RAG+CoT, COVER-Probe), `run_ablation_c6.py` (Merged-label KG), `run_c11.py` (KG+RAG Hybrid), `mindmap_*.py`,
    `structgpt_*.py` and `kpaths_*.py` (MindMap, StructGPT, K-Paths), and `ddi_specific_baselines.py` (TextDDI, DDI-GPT,
    CBR-DDI). `evaluation.py` parses the model outputs.
-4. **Runs.** `rerun_2026_09/code/run_main_table.py` runs every method for one model on every pair
-   (`rerun_2026_09/code/run_all.sh` launches the models in parallel). The controlled experiments use
+4. **Runs.** `rerun_2026_09/code/run_main_table.py` runs every method for one model on every pair. The controlled experiments use
    `run_threearm_ablation.py`, `run_coverage_disclosure_ablation.py`, `run_ddi_specific_baselines.py`,
    `run_druglevel_evidence_ablation.py` and `run_prompt_sensitivity.py`; `rerun_2026_09/code/batches/` holds the versions
    run for GPT-5.4 and the Drug-level prompt variants. Models are called through `rerun_2026_09/code/clients.py`,
    `llm_clients.py` and `llm_clients_together.py`, which read the API keys from the environment variables
    `OPENAI_API_KEY`, `GOOGLE_API_KEY`, `XAI_API_KEY` and `TOGETHER_API_KEY`.
 
-For example, the main run for one model:
-
-```bash
-python3 experiment_code/rerun_2026_09/code/run_main_table.py --model GPT-4o --output main_GPT-4o.json
-```
-
 ## Main results
 
-Interaction detection pooled over five LLMs on the 931 scored pairs (paper Table 2; 4,655 evaluations per method).
+Interaction detection pooled over five LLMs on the 931 scored pairs.
 P, R, F1_no_abst, and MCC use answered cases; R_all and F1_abst_err include unanswered cases, and Cov is the answered
 fraction.
 
