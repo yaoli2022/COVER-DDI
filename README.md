@@ -74,13 +74,15 @@ routing ablations and three adapted DDI systems (TextDDI, DDI-GPT, CBR-DDI).
 | Folder | Content |
 |---|---|
 | `code/` | the analysis pipeline (see [Running the code](#running-the-code)) |
+| `experiment_code/` | the code used to build the DrugBank KG and the benchmark and to run the methods with the LLMs (see [Experiment code](#experiment-code)) |
 | `labels/` | label manifests of the 931 COVER-DDI pairs and the 1,959 COVER-DDI-Ext pairs (`labels/README.md`) |
 | `freeze/` | MD5 list of every input the code reads and the inventory of the scored pairs (`freeze/README.md`) |
 | `results/main/` | every result reported in the paper |
 | `figures/` | the paper's figures, drawn from `results/main/` |
 | `logs/` | reports written by the self-test and the step 3 run |
 
-No script calls a model: every number is computed from the frozen model predictions and the label manifests.
+The analysis code in `code/` does not call any model: every reported number is computed from the frozen model predictions
+and the label manifests.
 
 ## Requirements
 
@@ -133,12 +135,41 @@ K-Paths lengths than `results/main/evidence_budget.csv`.
 | `step5_extra.py` | drug counts, entity audit, retrieval quality, parser audit, natural coverage, evidence budget |
 | `make_figures.py` | figures |
 
+## Experiment code
+
+`experiment_code/` shows how the experiments were run; it keeps the folder layout of the original experiment. All reported
+numbers can be reproduced from the released results with `code/`, without calling any model.
+
+1. **DrugBank knowledge graph.** `build_kg_db.py` parses the DrugBank XML release into the SQLite KG `drugbank_kg.db`
+   (approved drugs with pharmacology text and their interaction records). `parse_drugbank_xml_v2.py` builds the 300-record
+   corpus of the TF-IDF retriever, and `followup_2026_09/code/build_full_rag_index.py` the full-corpus retrieval index.
+2. **Benchmark.** `generate_test_cases_stratified.py` samples the COVER-DDI pairs from the DDInter code-B and code-V files,
+   stratified by coverage regime (`test_cases_stratified.py`); `build_cover_ddi_ext.py` samples COVER-DDI-Ext from the
+   twelve other ATC files (`test_cases_ext.py`). The scored labels after the label audit are in `labels/`.
+3. **Methods.** `ddi_kg.py` assigns each pair its coverage regime and KG evidence (read through `drugbank_data.py`), and
+   `ddi_rag.py` is the TF-IDF retriever. The prompts are in `verification_agent_v2.py` (LLM-only, Self-verify, TF-IDF RAG,
+   RAG+CoT, COVER-Probe), `run_ablation_c6.py` (Merged-label KG), `run_c11.py` (KG+RAG Hybrid), `mindmap_*.py`,
+   `structgpt_*.py` and `kpaths_*.py` (MindMap, StructGPT, K-Paths), and `ddi_specific_baselines.py` (TextDDI, DDI-GPT,
+   CBR-DDI). `evaluation.py` parses the model outputs.
+4. **Runs.** `rerun_2026_09/code/run_main_table.py` runs every method for one model on every pair
+   (`rerun_2026_09/code/run_all.sh` launches the models in parallel). The controlled experiments use
+   `run_threearm_ablation.py`, `run_coverage_disclosure_ablation.py`, `run_ddi_specific_baselines.py`,
+   `run_druglevel_evidence_ablation.py` and `run_prompt_sensitivity.py`; `rerun_2026_09/code/batches/` holds the versions
+   run for GPT-5.4 and the Drug-level prompt variants. Models are called through `rerun_2026_09/code/clients.py`,
+   `llm_clients.py` and `llm_clients_together.py`, which read the API keys from the environment variables
+   `OPENAI_API_KEY`, `GOOGLE_API_KEY`, `XAI_API_KEY` and `TOGETHER_API_KEY`.
+
+For example, the main run for one model:
+
+```bash
+python3 experiment_code/rerun_2026_09/code/run_main_table.py --model GPT-4o --output main_GPT-4o.json
+```
+
 ## Main results
 
-### Interaction detection (paper Table 2)
-
-Interaction detection pooled over five LLMs on the 931 scored pairs (4,655 evaluations per method). P, R, F1_no_abst, and
-MCC use answered cases; R_all and F1_abst_err include unanswered cases, and Cov is the answered fraction.
+Interaction detection pooled over five LLMs on the 931 scored pairs (paper Table 2; 4,655 evaluations per method).
+P, R, F1_no_abst, and MCC use answered cases; R_all and F1_abst_err include unanswered cases, and Cov is the answered
+fraction.
 
 | Type | Method | P | R | F1_no_abst | MCC | R_all | F1_abst_err | Cov |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -153,66 +184,11 @@ MCC use answered cases; R_all and F1_abst_err include unanswered cases, and Cov 
 | | Merged-label KG | 0.963 | 0.886 | 0.923 | 0.696 | 0.466 | 0.521 | 0.461 |
 | | COVER-Probe | 0.947 | 0.829 | 0.884 | 0.656 | 0.413 | 0.488 | 0.476 |
 
-### Detection by coverage regime (paper Table 3)
-
-Detection by coverage regime, pooled over five LLMs. Pair-level contains only positive pairs, so MCC is undefined; it is
-reported by answered recall (R) and abstention. The other regimes report MCC on answered cases.
-
-| Method | Pair-level R | Pair-level Abst | Drug-level MCC | Partial MCC | Out-of-KG MCC |
-|---|---:|---:|---:|---:|---:|
-| LLM-only | 0.836 | 0.082 | 0.379 | 0.401 | 0.299 |
-| Self-verify | 0.833 | 0.068 | 0.350 | 0.395 | 0.273 |
-| TF-IDF RAG | 0.661 | 0.248 | 0.358 | 0.334 | 0.264 |
-| RAG+CoT | 0.809 | 0.432 | 0.363 | 0.344 | 0.349 |
-| MindMap | 0.737 | 0.108 | 0.319 | 0.297 | 0.244 |
-| StructGPT | 0.996 | 0.000 | 0.266 | 0.423 | 0.360 |
-| K-Paths | 0.982 | 0.001 | 0.230 | 0.344 | 0.267 |
-| KG+RAG Hybrid | 0.996 | 0.374 | 0.322 | 0.400 | 0.287 |
-| Merged-label KG | 1.000 | 0.223 | 0.327 | 0.601 | 0.495 |
-| COVER-Probe | 0.996 | 0.374 | 0.281 | 0.572 | 0.388 |
-
-### Selection versus accuracy (paper Table 4)
-
-COVER-Probe against LLM-only, pooled over five LLMs. Risk is the error rate among answered evaluations; LLM-only's risk at
-its own coverage equals its expected risk after random abstention to the probe's coverage. The error difference compares
-the two on the evaluations both answer. Differences are COVER-Probe minus LLM-only; intervals resample pairs.
-
-| Regimes | COVER-Probe Cov | COVER-Probe Risk | LLM-only Risk | Risk difference [95% CI] | Cases both answer N | Error difference [95% CI] |
-|---|---:|---:|---:|---|---:|---|
-| All regimes | 0.476 | 0.158 | 0.282 | −0.124 [−0.143, −0.105] | 2,178 | −0.050 [−0.067, −0.033] |
-| Pair-level | 0.626 | 0.004 | 0.164 | −0.160 [−0.193, −0.130] | 727 | −0.139 [−0.170, −0.110] |
-| No direct record | 0.423 | 0.237 | 0.326 | −0.089 [−0.113, −0.066] | 1,451 | −0.005 [−0.024, +0.014] |
-| Drug-level | 0.438 | 0.279 | 0.259 | +0.021 [−0.020, +0.062] | 574 | +0.005 [−0.034, +0.044] |
-| Partial | 0.410 | 0.183 | 0.337 | −0.154 [−0.183, −0.124] | 664 | −0.011 [−0.030, +0.009] |
-| Out-of-KG | 0.428 | 0.287 | 0.464 | −0.176 [−0.241, −0.113] | 213 | −0.014 [−0.062, +0.032] |
-
-### Coverage-only label-prior control (paper appendix)
-
-A rule that observes only the coverage regime is fitted on 465 randomly chosen pairs (seed 20260818) and evaluated, together
-with always-`YES` and the model-based methods, on the same 466 held-out pairs, pooled over five LLMs. F1 and MCC use each
-method's answered subset, so the rows are not matched-case rankings.
-
-| Policy or method | Cov | F1_no_abst | MCC | F1_abst_err |
-|---|---:|---:|---:|---:|
-| Coverage-only rule | 1.000 | 0.864 | 0.543 | 0.864 |
-| Always `YES` | 1.000 | 0.826 | – | 0.826 |
-| LLM-only | 0.873 | 0.769 | 0.475 | 0.687 |
-| Self-verify | 0.905 | 0.759 | 0.438 | 0.699 |
-| TF-IDF RAG | 0.764 | 0.637 | 0.407 | 0.491 |
-| RAG+CoT | 0.504 | 0.741 | 0.405 | 0.415 |
-| MindMap | 0.909 | 0.636 | 0.403 | 0.581 |
-| StructGPT | 0.848 | 0.801 | 0.560 | 0.697 |
-| K-Paths | 0.938 | 0.746 | 0.447 | 0.707 |
-| KG+RAG Hybrid | 0.761 | 0.746 | 0.521 | 0.578 |
-| COVER-Probe | 0.483 | 0.876 | 0.637 | 0.490 |
-| Merged-label KG | 0.457 | 0.916 | 0.656 | 0.515 |
-
 ## Figures
 
 | File | Paper |
 |---|---|
 | `figures/fig_regime_prior.pdf` | Figure 2: answered-case F1 minus always-`YES` F1 on each method's own answered subset |
 | `figures/fig_direct_record.pdf` | Figure 3: answered recall on Pair-level pairs and on the three regimes without a direct record |
-| `figures/fig_direct_record_two_panel.pdf` | Figure 3, two-panel version |
 | `figures/fig_selection.pdf` | Figure 4: COVER-Probe minus LLM-only, error on shared answered cases and risk at each method's own coverage |
 | `figures/fig_risk_coverage.pdf` | Appendix: risk–coverage over the four nested evidence tiers |
